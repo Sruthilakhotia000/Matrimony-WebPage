@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shaadi.com – Bride Registration</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body> 
+    <div id="background-image-holder">
+    </div>
+    <!-- Logo Section -->
+    <header>
+        <h1>Shaadi.com</h1>
+        <h3>Bride Registration Form</h3>
+    </header>
+
+    <hr>
+
+    <form action="#" method="post" enctype="multipart/form-data">
+
+        <!-- PERSONAL INFORMATION -->
+        <section>
+            <h2>Personal Information</h2>
+
+            <label>Full Name:</label><br>
+            <input type="text" name="full_name" required><br><br>
+
+            <label>Profile For:</label><br>
+            <select name="profile_for" required>
+                <option value="self">Self</option>
+                <option value="daughter">Daughter</option>
+                <option value="sister">Sister</option>
+                <option value="other">Other</option>
+            </select><br><br>
+
+            <label>Date of Birth:</label><br>
+            <input type="date" name="dob" required><br><br>
+
+            <label>Age:</label><br>
+            <input type="number" name="age" min="18" required><br><br>
+
+            <label>Gender:</label><br>
+            <input type="text"  name="gender" readonly><br><br>
+
+            <label>Height (in cm):</label><br>
+            <input type="number" name="height" required><br><br>
+
+            <label>Weight (in kg):</label><br>
+            <input type="number" name="weight"><br><br>
+
+            <label>Body Type:</label><br>
+            <select name="body_type">
+                <option>Slim</option>
+                <option>Average</option>
+                <option>Athletic</option>
+                <option>Heavy</option>
+            </select><br><br>
+
+            <label>Complexion:</label><br>
+            <select name="complexion">
+                <option>Fair</option>
+                <option>Wheatish</option>
+                <option>Dark</option>
+            </select><br><br>
+
+            <label>Mother Tongue:</label><br>
+            <input type="text" name="mother_tongue"><br><br>
+
+            <label>Contact Number:</label><br>
+            <input type="tel" name="contact"><br><br>
+
+            <label>Email Address:</label><br>
+            <input type="email" name="email"><br><br>
+
+            <label>Profile Photo:</label><br>
+            <input type="file" name="profile_photo" accept="image/*"><br><br>
+
+            <label>Additional Photos:</label><br>
+            <input type="file" name="additional_photos" accept="image/*" multiple><br><br>
+        </section>
+
+        <hr>
+
+        <!-- FAMILY DETAILS -->
+        <section>
+            <h2>Family Details</h2>
+
+            <label>Father’s Status:</label><br>
+            <select name="father_status">
+                <option>Employed</option>
+                <option>Retired</option>
+                <option>Business</option>
+                <option>Not Alive</option>
+            </select><br><br>
+
+            <label>Mother’s Status:</label><br>
+            <select name="mother_status">
+                <option>Homemaker</option>
+                <option>Employed</option>
+                <option>Retired</option>
+                <option>Not Alive</option>
+            </select><br><br>
+
+            <label>Brothers:</label><br>
+            <input type="number" name="brothers" min="0"><br><br>
+
+            <label>Sisters:</label><br>
+            <input type="number" name="sisters" min="0"><br><br>
+
+            <label>Family Type:</label><br>
+            <select name="family_type">
+                <option>Joint</option>
+                <option>Nuclear</option>
+            </select><br><br>
+
+            <label>Family Values:</label><br>
+            <select name="family_values">
+                <option>Traditional</option>
+                <option>Moderate</option>
+                <option>Liberal</option>
+            </select><br><br>
+
+            <label>Affluence Level:</label><br>
+            <select name="affluence">
+                <option>Middle Class</option>
+                <option>Upper Middle Class</option>
+                <option>Rich</option>
+                <option>Affluent</option>
+            </select><br><br>
+        </section>
+
+        <hr>
+
+        <!-- RELIGION & COMMUNITY -->
+        <section>
+            <h2>Religion & Community</h2>
+
+            <label>Religion:</label><br>
+            <input type="text" name="religion"><br><br>
+
+            <label>Caste:</label><br>
+            <input type="text" name="caste"><br><br>
+
+            <label>Sub-Caste:</label><br>
+            <input type="text" name="subcaste"><br><br>
+
+            <label>Gotra:</label><br>
+            <input type="text" name="gotra"><br><br>
+
+            <label>Horoscope Required?</label><br>
+            <select name="horoscope_required">
+                <option>Yes</option>
+                <option>No</option>
+            </select><br><br>
+
+            <label>Star / Nakshatra:</label><br>
+            <input type="text" name="nakshatra"><br><br>
+
+            <label>Rashi / Zodiac:</label><br>
+            <input type="text" name="rashi"><br><br>
+        </section>
+
+        <hr>
+
+        <!-- EDUCATION & CAREER -->
+        <section>
+            <h2>Education & Career</h2>
+
+            <label>Highest Qualification:</label><br>
+            <input type="text" name="qualification"><br><br>
+
+            <label>Education Details:</label><br>
+            <textarea name="education_details"></textarea><br><br>
+
+            <label>Working Status:</label><br>
+            <select name="working_status">
+                <option>Working</option>
+                <option>Not Working</option>
+            </select><br><br>
+
+            <label>Occupation:</label><br>
+            <input type="text" name="occupation"><br><br>
+
+            <label>Job Title:</label><br>
+            <input type="text" name="job_title"><br><br>
+
+            <label>Company Name:</label><br>
+            <input type="text" name="company"><br><br>
+
+            <label>Annual Income:</label><br>
+            <input type="text" name="income"><br><br>
+
+            <label>Work Location:</label><br>
+            <input type="text" name="work_location"><br><br>
+        </section>
+
+        <hr>
+
+        <!-- LIFESTYLE & INTERESTS -->
+        <section>
+            <h2>Lifestyle & Interests</h2>
+
+            <label>Dietary Preference:</label><br>
+            <select name="diet">
+                <option>Veg</option>
+                <option>Non-Veg</option>
+                <option>Eggetarian</option>
+                <option>Vegan</option>
+            </select><br><br>
+
+            <label>Smoking:</label><br>
+            <select name="smoking">
+                <option>No</option>
+                <option>Yes</option>
+                <option>Occasionally</option>
+            </select><br><br>
+
+            <label>Drinking:</label><br>
+            <select name="drinking">
+                <option>No</option>
+                <option>Yes</option>
+                <option>Occasionally</option>
+            </select><br><br>
+
+            <label>Hobbies:</label><br>
+            <textarea name="hobbies"></textarea><br><br>
+
+            <label>Interests:</label><br>
+            <textarea name="interests"></textarea><br><br>
+
+            <label>Languages Known:</label><br>
+            <input type="text" name="languages"><br><br>
+        </section>
+
+        <hr>
+
+        <!-- LOCATION DETAILS -->
+        <section>
+            <h2>Location Details</h2>
+
+            <label>Address:</label><br>
+            <textarea name="Address"></textarea><br><br>
+
+            <label>Country:</label><br>
+            <input type="text" name="country"><br><br>
+
+            <label>State:</label><br>
+            <input type="text" name="state"><br><br>
+
+            <label>City:</label><br>
+            <input type="text" name="city"><br><br>
+
+        </section>
+
+        <hr>
+
+        <!-- ABOUT ME -->
+        <section>
+            <h2>About Me</h2>
+            <textarea name="about_me" rows="5" placeholder="Describe yourself..."></textarea><br><br>
+        </section>
+
+        <hr>
+
+        <!-- PARTNER PREFERENCES -->
+        <section>
+            <h2>Partner Preferences</h2>
+
+            <label>Preferred Age Range:</label><br>
+            <input type="text" name="preferred_age"><br><br>
+
+            <label>Preferred Height Range:</label><br>
+            <input type="text" name="preferred_height"><br><br>
+
+            <label>Religion Preference:</label><br>
+            <input type="text" name="preferred_religion"><br><br>
+
+            <label>Caste Preference:</label><br>
+            <input type="text" name="preferred_caste"><br><br>
+
+            <label>Education Preference:</label><br>
+            <input type="text" name="preferred_education"><br><br>
+
+            <label>Occupation Preference:</label><br>
+            <input type="text" name="preferred_occupation"><br><br>
+
+            <label>Location Preference:</label><br>
+            <input type="text" name="preferred_location"><br><br>
+
+            <label>Income Preference:</label><br>
+            <input type="text" name="preferred_income"><br><br>
+
+            <label>Lifestyle Preferences:</label><br>
+            <textarea name="preferred_lifestyle"></textarea><br><br>
+
+        </section>
+
+        <hr>
+
+        <!-- ACCOUNT SETUP SECTION -->
+<section>
+    <h2>Account Setup</h2>
+
+    <!-- Phone Number -->
+    <label for="phone">Phone Number:</label><br>
+    <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required><br><br>
+    <button type="button" class="verify-btn">Verify</button>
+    <br><br>
+
+    <!-- Phone Verification -->
+    <label for="phone_otp">Phone Number Verification (OTP):</label><br>
+    <input type="text" id="phone_otp" name="phone_otp" placeholder="Enter OTP received on phone"><br><br>
+
+    <!-- Email -->
+    <label for="email">Email Address:</label><br>
+    <input type="email" id="email" name="email" placeholder="Enter your email address" required><br><br>
+    <button type="button" class="verify-btn">Verify</button>
+    <br><br>
+
+    <!-- Email Verification -->
+    <label for="email_code">Email Verification Code:</label><br>
+    <input type="text" id="email_code" name="email_code" placeholder="Enter verification code sent to email"><br><br>
+
+    <!-- Username -->
+    <label for="username">Username:</label><br>
+    <input type="text" id="username" name="username" placeholder="Choose a username" required><br><br>
+
+    <!-- Password -->
+    <label for="password">Password:</label><br>
+    <input type="password" id="password" name="password" placeholder="Enter password" required><br><br>
+
+    <!-- Confirm Password -->
+    <label for="confirm_password">Confirm Password:</label><br>
+    <input type="password" id="confirm_password" name="confirm_password" placeholder="Re-enter password" required><br><br>
+
+
+    <!-- Buttons -->
+    <button type="submit">Submit</button>
+    <button type="reset">Cancel</button>
+</section>
+
+    </form>
+</body>
+</html>

@@ -1,0 +1,181 @@
+/* ===============================
+   GLOBAL STYLES
+   =============================== */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(to bottom right, #ffdde1, #ee9ca7);
+    margin: 0;
+    padding: 0;
+}
+
+/* Background image container */
+#background-image-holder {
+    background-image: url('https://images.pexels.com/photos/1024986/pexels-photo-1024986.jpeg');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    height: 250px;
+    filter: brightness(0.75);
+}
+
+/* ===============================
+   HEADER STYLING
+   =============================== */
+header {
+    text-align: left;
+    padding: 20px;
+    position: relative;
+}
+
+header h1 {
+    font-size: 40px;
+    color: #b30059;
+    margin: 10px 0;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px #ffffff;
+}
+
+header h3 {
+    font-size: 20px;
+    color: #4d0033;
+    margin-top: 5px;
+}
+
+/* ===============================
+   FORM STYLING
+   =============================== */
+form {
+    width: 80%;
+    margin: 30px auto;
+    background: #ffffffd2;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+/* Each section block */
+section {
+    background: #fff7fb;
+    padding: 20px;
+    border: 1px solid #e6cce8;
+    border-radius: 10px;
+    margin-bottom: 40px;
+}
+
+section h2 {
+    font-size: 24px;
+    color: #99004d;
+    margin-bottom: 15px;
+    border-left: 5px solid #ff66b3;
+    padding-left: 10px;
+}
+
+/* Labels */
+label {
+    font-size: 16px;
+    font-weight: bold;
+    color: #660033;
+}
+
+/* Inputs */
+input[type="text"],
+input[type="number"],
+input[type="date"],
+input[type="email"],
+input[type="password"],
+input[type="tel"],
+input[type="file"],
+input[type="search"],
+textarea,
+select {
+    width: 95%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cc99b8;
+    border-radius: 8px;
+    font-size: 15px;
+    background: #fff;
+    transition: 0.3s;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: #ff3399;
+    box-shadow: 0 0 5px #ff66c4;
+    outline: none;
+}
+
+/* Horizontal Rule styling */
+hr {
+    border: none;
+    height: 2px;
+    width: 100%;
+    background: #ffb3d9;
+    margin: 40px 0;
+}
+
+/* ===============================
+   BUTTONS
+   =============================== */
+button[type="submit"],
+button[type="reset"] {
+    font-size: 16px;
+    padding: 12px 25px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    margin-right: 15px;
+    transition: 0.3s ease;
+}
+/* Verify Buttons beside phone/email */
+.verify-btn {
+    display: inline-block;
+    padding: 8px 16px;
+    background: #ff4da6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    margin-left: 10px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    font-size: 14px;
+}
+
+.verify-btn:hover {
+    background: #e60073;
+}
+
+/* Submit Button */
+button[type="submit"] {
+    background: #cc0066;
+    color: white;
+}
+button[type="submit"]:hover {
+    background: #ff1a8c;
+}
+
+/* Reset Button */
+button[type="reset"] {
+    background: #999;
+    color: white;
+}
+button[type="reset"]:hover {
+    background: #555;
+}
+
+/* ===============================
+   RESPONSIVE DESIGN
+   =============================== */
+@media (max-width: 768px) {
+    form {
+        width: 95%;
+        padding: 15px;
+    }
+
+    input, textarea, select {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+}
